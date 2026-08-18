@@ -1,0 +1,9 @@
+<?xml version = "1.0" encoding = "UTF-8"?> <!-- Declaración XML -->
+
+<!--KFPS-->
+<!--EJERCICIO_1-->
+
+<libro id="11" autor="Karla Patal" anio="2024" disponible="true"> <!-- Elemento 1 -->
+    <titulo> Introducción a Amazon Web Sevices</titulo>           <!-- Nombre del libro -->
+    <editorial>Editorial Tech </editorial>                        <!-- Nombre de la editorial -->
+</libro>                                                          <!-- Cierre del elemento 1 -->

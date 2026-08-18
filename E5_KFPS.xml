@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>           <!-- Declaración XML -->
+
+<!--KFPS-->
+<!--EJERCICIO_5-->
+
+<empleados>                                      <!-- Elemento raíz -->
+
+    <!-- Empleado 1 -->
+    <empleado>                                   <!-- Elemento 1 -->
+        <nombre>Karla</nombre>                   <!-- Nombre del empleado -->
+        <apellido>Patal</apellido>               <!-- Apellido del empleado -->
+        <edad>17</edad>                          <!-- Edad del empleado -->
+        <departamento>Tecnología</departamento>  <!-- Departamento asignado -->
+        <cargo>Diseño</cargo>                    <!-- Cargo del empleado -->
+    </empleado>
+
+    <!-- Empleado 2 -->
+    <empleado>                                   <!-- Elemento 2 -->
+        <nombre>Javiercito</nombre>              <!-- Nombre del empleado -->
+        <apellido>Top</apellido>                 <!-- Apellido del empleado -->
+        <edad>17</edad>                          <!-- Edad del empleado -->
+        <departamento>Tecnología</departamento>  <!-- Departamento asignado -->
+        <cargo>Programador Web</cargo>           <!-- Cargo del empleado -->
+    </empleado>
+
+    <!-- Empleado 3 -->
+    <empleado>                                   <!-- Elemento 3 -->
+        <nombre>Sofia</nombre>                   <!-- Nombre del empleado -->
+        <apellido>Patzan</apellido>              <!-- Apellido del empleado -->
+        <edad>17</edad>                          <!-- Edad del empleado -->
+        <departamento>Marketing</departamento>   <!-- Departamento asignado -->
+        <cargo>Analista Digital</cargo>          <!-- Cargo del empleado -->
+    </empleado>
+
+    <!-- Empleado 4 -->
+    <empleado>                                   <!-- Elemento 4 -->
+        <nombre>Jostyn</nombre>                  <!-- Nombre del empleado -->
+        <apellido>Patzan</apellido>              <!-- Apellido del empleado -->
+        <edad>17</edad>                          <!-- Edad del empleado -->
+        <departamento>Sistemas</departamento>    <!-- Departamento asignado -->
+        <cargo>Administrador de Base de Datos</cargo> <!-- Cargo del empleado -->
+    </empleado>
+
+    <!-- Empleado 5 -->
+    <empleado>                                   <!-- Elemento 5 -->
+        <nombre>Alessandra</nombre>              <!-- Nombre del empleado -->
+        <apellido>Juárez</apellido>              <!-- Apellido del empleado -->
+        <edad>16</edad>                          <!-- Edad del empleado -->
+        <departamento>Recursos Humanos</departamento> <!-- Departamento asignado -->
+        <cargo>Coordinadora de Personal</cargo> <!-- Cargo del empleado -->
+    </empleado>
+
+    <!-- Empleado 6 -->
+    <empleado>                                   <!-- Elemento 6 -->
+        <nombre>Carlitos</nombre>                <!-- Nombre del empleado -->
+        <apellido>Pirir</apellido>               <!-- Apellido del empleado -->
+        <edad>17</edad>                          <!-- Edad del empleado -->
+        <departamento>Soporte Técnico</departamento> <!-- Departamento asignado -->
+        <cargo>Técnico de Redes</cargo>          <!-- Cargo del empleado -->
+    </empleado>
+
+</empleados>

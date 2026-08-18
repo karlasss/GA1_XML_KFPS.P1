@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>           <!-- Declaración XML -->
+
+<!--KFPS-->
+<!--EJERCICIO_4-->
+
+<catalogo>                                       <!-- Elemento raíz -->
+
+    <!-- Producto 1 -->
+    <producto>                                   <!-- Elemento 1 -->
+        <nombre>Audífonos Redmi Buds 8 Lite</nombre>                                             <!-- Nombre del producto -->
+        <descripcion>Audífonos inalámbricos Xiaomi con cancelación activa de ruido</descripcion> <!-- Descripción -->
+        <precio>219.00</precio>                                                                  <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                        <!-- Contenedor de características -->
+            <caracteristica nombre="Conectividad">Bluetooth 5.4</caracteristica>                 <!-- Característica 1 -->
+            <caracteristica nombre="Cancelación de ruido">ANC 42dB</caracteristica>              <!-- Característica 2 -->
+            <caracteristica nombre="Batería">Hasta 36 horas</caracteristica>                     <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 2 -->
+    <producto>                                   <!-- Elemento 2 -->
+        <nombre>Power Bank Samsung P4520</nombre>                                                 <!-- Nombre del producto -->
+        <descripcion>Batería portátil de carga super rápida con triple puerto USB-C</descripcion> <!-- Descripción -->
+        <precio>331.00</precio>                                                                   <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                         <!-- Contenedor de características -->
+            <caracteristica nombre="Capacidad">20,000 mAh</caracteristica>                        <!-- Característica 1 -->
+            <caracteristica nombre="Potencia">45W Super Fast Charge 2.0</caracteristica>          <!-- Característica 2 -->
+            <caracteristica nombre="Tecnología">Power Delivery 3.0</caracteristica>               <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 3 -->
+    <producto>                                   <!-- Elemento 3 -->
+        <nombre>Teclado Redragon Horus TKL K621</nombre>                                      <!-- Nombre del producto -->
+        <descripcion>Teclado mecánico inalámbrico para gamers en idioma español</descripcion> <!-- Descripción -->
+        <precio>550.00</precio>                                                               <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                     <!-- Contenedor de características -->
+            <caracteristica nombre="Tipo de switch">Red Low Profile</caracteristica>          <!-- Característica 1 -->
+            <caracteristica nombre="Iluminación">RGB Personalizable</caracteristica>          <!-- Característica 2 -->
+            <caracteristica nombre="Idioma">Español</caracteristica>                          <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 4 -->
+    <producto>                                   <!-- Elemento 4 -->
+        <nombre>Computadora Dell Pro Slim QCS1250</nombre>                                              <!-- Nombre del producto -->
+        <descripcion>Computadora de escritorio empresarial Dell formato Small Form Factor</descripcion> <!-- Descripción -->
+        <precio>7950.00</precio>                                                                        <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                               <!-- Contenedor de características -->
+            <caracteristica nombre="Procesador">Intel Core i5-14500 2.60 GHz</caracteristica>           <!-- Característica 1 -->
+            <caracteristica nombre="Memoria RAM">8 GB DDR5</caracteristica>                             <!-- Característica 2 -->
+            <caracteristica nombre="Almacenamiento">512 GB SSD</caracteristica>                         <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 5 -->
+    <producto>                                   <!-- Elemento 5 -->
+        <nombre>Laptop Asus Vivobook X1404VAP</nombre>                                       <!-- Nombre del producto -->
+        <descripcion>Laptop liviana Asus de 14 pulgadas para trabajo y estudio</descripcion> <!-- Descripción -->
+        <precio>4645.00</precio>                                                             <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                    <!-- Contenedor de características -->
+            <caracteristica nombre="Procesador">Intel Core 5 120U</caracteristica>           <!-- Característica 1 -->
+            <caracteristica nombre="Pantalla">14 pulgadas Full HD</caracteristica>           <!-- Característica 2 -->
+            <caracteristica nombre="Almacenamiento">256 GB SSD</caracteristica>              <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 6 -->
+    <producto>                                   <!-- Elemento 6 -->
+        <nombre>Barra de Luz Tera TERA-AML-T1-RGB</nombre>                                                 <!-- Nombre del producto -->
+        <descripcion>Lámpara y barra de iluminación dinámica RGB para monitor de computadora</descripcion> <!-- Descripción -->
+        <precio>499.00</precio>                                                                            <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                                  <!-- Contenedor de características -->
+            <caracteristica nombre="Iluminación">Dinámica RGB</caracteristica>                             <!-- Característica 1 -->
+            <caracteristica nombre="Diseño">Anti reflejo para pantalla</caracteristica>                    <!-- Característica 2 -->
+            <caracteristica nombre="Color">Negro</caracteristica>                                          <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 7 -->
+    <producto>                                   <!-- Elemento 7 -->
+        <nombre>Laptop HP ProBook 460 G11</nombre>                                       <!-- Nombre del producto -->
+        <descripcion>Laptop profesional HP de alto rendimiento corporativo</descripcion> <!-- Descripción -->
+        <precio>8554.00</precio>                                                         <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                <!-- Contenedor de características -->
+            <caracteristica nombre="Procesador">Intel Core Ultra 5-125U</caracteristica> <!-- Característica 1 -->
+            <caracteristica nombre="Memoria RAM">16 GB DDR5</caracteristica>             <!-- Característica 2 -->
+            <caracteristica nombre="Almacenamiento">1 TB SSD M.2</caracteristica>        <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 8 -->
+    <producto>                                   <!-- Elemento 8 -->
+        <nombre>HP ProDesk 400 G9 SFF</nombre>                                                <!-- Nombre del producto -->
+        <descripcion>Computadora de escritorio empresarial HP de factor pequeño</descripcion> <!-- Descripción -->
+        <precio>9594.00</precio>                                                              <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                     <!-- Contenedor de características -->
+            <caracteristica nombre="Procesador">Intel Core i7-14700</caracteristica>          <!-- Característica 1 -->
+            <caracteristica nombre="Memoria RAM">16 GB</caracteristica>                       <!-- Característica 2 -->
+            <caracteristica nombre="Sistema Operativo">Windows 11 Pro</caracteristica>        <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 9 -->
+    <producto>                                   <!-- Elemento 9 -->
+        <nombre>Audífonos Logitech H390</nombre>                                            <!-- Nombre del producto -->
+        <descripcion>Audífonos estéreo con micrófono integrado y conexión USB</descripcion> <!-- Descripción -->
+        <precio>189.00</precio>                                                             <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                   <!-- Contenedor de características -->
+            <caracteristica nombre="Conexión">Cable USB-A</caracteristica>                  <!-- Característica 1 -->
+            <caracteristica nombre="Micrófono">Con supresión de ruido</caracteristica>      <!-- Característica 2 -->
+            <caracteristica nombre="Color">Negro</caracteristica>                           <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 10 -->
+    <producto>                                   <!-- Elemento 10 -->
+        <nombre>Teclado Logitech Signature K650</nombre>                                        <!-- Nombre del producto -->
+        <descripcion>Teclado inalámbrico con reposamuñecas integrado para oficina</descripcion> <!-- Descripción -->
+        <precio>320.00</precio>                                                                 <!-- Precio en Q (Quetzales) -->
+        <caracteristicas>                                                                       <!-- Contenedor de características -->
+            <caracteristica nombre="Conectividad">Bluetooth / Receptor Logi Bolt</caracteristica> <!-- Característica 1 -->
+            <caracteristica nombre="Resistencia">A salpicaduras de líquidos</caracteristica>    <!-- Característica 2 -->
+            <caracteristica nombre="Color">Blanco</caracteristica>                              <!-- Característica 3 -->
+        </caracteristicas>
+    </producto>
+
+</catalogo>

@@ -1,0 +1,13 @@
+<?xml version = "1.0" encoding = "UTF-8"?>       <!-- Declaración XML -->
+
+<!--KFPS-->
+<!--EJERCICIO_2-->
+
+<catalogo>                                       <!-- Elemento raíz -->
+    <libro id = "bk101">                         <!-- Elemento hijo con el atributo id-->
+        <titulo>Programación en Java</titulo>    <!-- Texto del título -->
+        <autor>Juan Pérez</autor>                <!-- Autor del libro-->
+        <precio moneda = "USD">25.20</precio>    <!-- Elemento con atributo y números-->
+        <publicacion>2023-09-01</publicacion>    <!-- Fecha en fomato ISO 8601 -->
+    </libro>
+</catalogo>

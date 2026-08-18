@@ -1,0 +1,17 @@
+<?xml version = "1.0" encoding = "UTF-8"?>       <!-- Declaración XML -->
+
+<!--KFPS-->
+<!--EJERCICIO_3-->
+
+<libros>                                         <!-- Elemento raíz -->
+    <libro titulo = "Cien años de soledad" autor = "Gabriel García Márquez" año = "1967" />     <!-- Elemento 1 -->
+    <libro titulo = "1984" autor = "George Orwell" año = "1949" />                              <!-- Elemento 2 -->
+    <libro titulo = "El gran Gatsby" autor = "F. Scott Fitzgerald" año = "1925" />              <!-- Elemento 3 -->
+    <libro titulo = "Don Quijote de la Mancha" autor = "Miguel de Cervantes" año = "1605" />    <!-- Elemento 4 -->
+    <libro titulo = "El Señor de los Anillos" autor = "J.R.R. Tolkien" año = "1954" />          <!-- Elemento 5 -->
+    <libro titulo = "El principito" autor = "Antoine de Saint-Exupéry" año = "1943" />          <!-- Elemento 6 -->
+    <libro titulo = "Harry Potter y la piedra filosofal" autor = "J.K. Rowling" año = "1997" /> <!-- Elemento 7 -->
+    <libro titulo = "Historia de dos ciudades" autor = "Charles Dickens" año = "1859" />        <!-- Elemento 8 -->
+    <libro titulo = "Orgullo y prejuicio" autor = "Jane Austen" año = "1813" />                 <!-- Elemento 9 -->
+    <libro titulo = "Matar a un ruiseñor" autor = "Harper Lee" año = "1960" />                  <!-- Elemento 10 -->
+</libros>
